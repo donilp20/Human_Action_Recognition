@@ -1,4 +1,3 @@
-Human Action Recognition
-venv
-best_vgg16.keras
-vgg16_finetuned.keras
+Human Action Recognition/
+venv/
+*.keras
